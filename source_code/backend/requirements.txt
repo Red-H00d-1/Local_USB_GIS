@@ -1,0 +1,11 @@
+requests
+aiohttp
+geopandas
+osmnx
+rasterio
+mercantile
+Pillow
+Shapely
+overturemaps
+pyarrow
+pytest
